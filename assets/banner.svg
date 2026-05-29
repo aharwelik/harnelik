@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="harnelik">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06120f"/>
+      <stop offset="0.55" stop-color="#08201c"/>
+      <stop offset="1" stop-color="#0a2c2f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g stroke="#103b39" stroke-width="1" opacity="0.5">
+    <path d="M0 80 H1280 M0 160 H1280 M0 240 H1280"/>
+    <path d="M160 0 V320 M320 0 V320 M480 0 V320 M640 0 V320 M800 0 V320 M960 0 V320 M1120 0 V320"/>
+  </g>
+  <!-- shield + proof check + replay arc -->
+  <g transform="translate(96,92)">
+    <path d="M62 4 L116 24 V74 C116 108 92 130 62 144 C32 130 8 108 8 74 V24 Z"
+          fill="none" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M38 72 L56 90 L92 50" fill="none" stroke="url(#accent)" stroke-width="7"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 120 a46 46 0 1 0 12 -30" fill="none" stroke="url(#accent)" stroke-width="3.5" opacity="0.6"/>
+  </g>
+  <text x="280" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+        font-size="58" font-weight="700" fill="#ecfeff">harnelik</text>
+  <text x="282" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+        font-size="21" fill="#5eead4">the proof-carrying agent harness — prove every step, replay any run, never overspend</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#9fe7da">
+    <rect x="282" y="212" width="150" height="30" rx="6" fill="#0a2622" stroke="#1d5450"/>
+    <text x="298" y="232">TypeScript</text>
+    <rect x="446" y="212" width="130" height="30" rx="6" fill="#0a2622" stroke="#1d5450"/>
+    <text x="462" y="232">Node 22+</text>
+    <rect x="590" y="212" width="190" height="30" rx="6" fill="#0a2622" stroke="#1d5450"/>
+    <text x="606" y="232">Tuned for Opus 4.8</text>
+  </g>
+  <text x="282" y="284" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+        font-size="18" fill="#6aa39a">Anthony Harwelik (Harness x Harwelik) · github.com/aharwelik · aharwelik@gmail.com</text>
+</svg>

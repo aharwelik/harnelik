@@ -1,0 +1,19 @@
+{
+  "name": "harnelik",
+  "version": "1.0.0",
+  "description": "A proof-carrying agent harness: every step must prove its effect or be quarantined. Deterministic record/replay + hard budget governor. Tuned for Claude Opus 4.8.",
+  "type": "module",
+  "bin": { "harnelik": "bin/harnelik.ts" },
+  "scripts": {
+    "test": "node test/run.ts",
+    "demo": "node bin/harnelik.ts demo",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["ai-agent", "harness", "proof-carrying", "verification", "record-replay", "anthropic", "claude", "opus", "typescript"],
+  "author": "Anthony Harwelik <aharwelik@gmail.com> (https://github.com/aharwelik)",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "peerDependencies": { "@anthropic-ai/sdk": ">=0.30.0" },
+  "peerDependenciesMeta": { "@anthropic-ai/sdk": { "optional": true } },
+  "devDependencies": { "typescript": ">=5.5.0", "@types/node": ">=22.0.0" }
+}
